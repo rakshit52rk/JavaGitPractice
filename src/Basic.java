@@ -1,5 +1,4 @@
-
-
+// Practicing basic Java concepts
 public class Basic {
 
     public static void main(String[] args) {
