@@ -7,6 +7,7 @@ public class Constructor {
         System.out.println("City in which bank is present : "+s1.city);
     }
 }
+// Practicing Java constructors and constructor chaining
 class Bank {
     String accountHolderName;
     int accountNumber;
