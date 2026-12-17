@@ -1,7 +1,7 @@
 public class Constructor {
     // Chaining constructor and calling them through this keyword
     public static void main(String [] args){
-    Bank s1 = new Bank();
+        Bank s1 = new Bank();
         System.out.println("Name of accountHolder : "+s1.accountHolderName);
         System.out.println("Acoount Number : "+s1.accountNumber);
         System.out.println("City in which bank is present : "+s1.city);
@@ -20,8 +20,8 @@ class Bank {
         System.out.println("second bank Constructor");
     }
     Bank(String accountHolderName, int accountNumber){
-     this( accountHolderName,accountNumber,"Hyderabad");
-     System.out.println("third bank Constructor");
+        this( accountHolderName,accountNumber,"Hyderabad");
+        System.out.println("third bank Constructor");
     }
     Bank(String accountHolderName, int accountNumber, String city){
         this.accountHolderName=accountHolderName;
@@ -30,4 +30,3 @@ class Bank {
         System.out.println("Its done");
     }
 }
-
