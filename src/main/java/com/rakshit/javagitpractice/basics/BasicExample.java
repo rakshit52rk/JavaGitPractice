@@ -1,5 +1,7 @@
+package com.rakshit.javagitpractice.basics;
+
 // Practicing basic Java concepts
-public class Basic {
+public class BasicExample {
 
     public static void main(String[] args) {
         BankAccount b1 = new BankAccount();

@@ -1,5 +1,6 @@
+package com.rakshit.javagitpractice.interfaces;
 
-public class InterfaceClass {
+public class InterfaceExample {
     public static void main(String[] args) {
         Order o = new OnlineOrder();
         o.placeOrder();

@@ -1,4 +1,6 @@
-public class Constructor {
+package com.rakshit.javagitpractice.constructors;
+
+public class ConstructorExample {
     // Chaining constructor and calling them through this keyword
     public static void main(String [] args){
         Bank s1 = new Bank();

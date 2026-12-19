@@ -1,4 +1,6 @@
-public class NotificationMessage {
+package com.rakshit.javagitpractice.polymorphism;
+
+public class NotificationExample {
     public static void main(String[] args) {
         Notification n1 = new EmailNotification();
         Notification n2 = new SMSNotification();

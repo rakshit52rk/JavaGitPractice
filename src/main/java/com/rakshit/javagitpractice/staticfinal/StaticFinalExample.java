@@ -1,5 +1,7 @@
+package com.rakshit.javagitpractice.staticfinal;
+
 // Static and final keyword in java
-public class demo3 {
+public class StaticFinalExample {
     public static void main(String[] args) {
         final String section ;
        // section ="A";
