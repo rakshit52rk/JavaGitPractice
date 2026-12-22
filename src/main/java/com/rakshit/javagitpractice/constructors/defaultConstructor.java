@@ -19,7 +19,6 @@ public class defaultConstructor {
 }
 
 class mobilePhone {
-
     // Instance variables:
     // These variables belong to each object of the mobilePhone class.
     String brand;
