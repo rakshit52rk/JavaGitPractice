@@ -1,25 +1,17 @@
 package com.rakshit.javagitpractice.exceptions;
-
+import java.util.Scanner;
 public class ExceptionHandlingExample {
     public static void main(String[] args) {
-        int availableStock = 15;
-        int orderQuantity = 10;
-        try {
-            System.out.println("Welcome to Online Shopping");
-            if (orderQuantity > availableStock) {
-                throw new IllegalArgumentException(
-                        "Sorry! Only " + availableStock + " items are available."
-                );
-            }
-            availableStock = availableStock - orderQuantity;
-            System.out.println("Order placed successfully");
-            System.out.println("Remaining stock  : " + availableStock);
+        System.out.println("Enter the price of the product");
+        Scanner sc = new Scanner(System.in);
+        int price = sc.nextInt();
+        if(price <0){
+            throw new invalidPriceException("The price is invalid ");
         }
-        catch (IllegalArgumentException e) {
-            System.out.println("Order Failed : " + e.getMessage());
-        }
-        finally {
-            System.out.println("Thank you for shopping");
-        }
+    }
+    }
+class invalidPriceException extends RuntimeException{
+    public invalidPriceException (String message){
+        super(message);
     }
 }
