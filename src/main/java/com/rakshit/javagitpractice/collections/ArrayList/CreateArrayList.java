@@ -11,7 +11,11 @@ public class CreateArrayList {
             int num = sc.nextInt();
             arr.add(num);
         }
-        System.out.println(arr);
+        System.out.println("array is directly printed with brackets"+arr);
+        for(int j=0 ; j<n ; j++){
+            System.out.print(" " + arr.get(j));
+        }
+        System.out.println(arr.get(n-1));
         sc.close();
     }
 }
