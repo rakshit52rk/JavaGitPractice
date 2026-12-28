@@ -17,3 +17,8 @@ public class LargestNumber {
         System.out.println("Smallest element in the ArrayList is : " + arr.get(0));
     }
 }
+//add()	Add an element
+//contains()	Check whether an element exists
+//remove()	Remove an element
+//size()	Get the number of elements
+//get()	Access an element
