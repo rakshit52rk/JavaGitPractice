@@ -16,6 +16,16 @@ public class reverseArrayList {
         for(int i=n-1;i>=0;i--){
             nums.add(arr.get(i));
         }
-        System.out.println("Reversed arrayList :"+ nums);
+        int s=0;
+        int e=n-1;
+        while(s<e){
+            int temp = arr.get(s);
+            arr.set(s,arr.get(e));
+            arr.set(e,temp);
+            s++;
+            e--;
+        }
+        System.out.println("Reversed new arrayList :"+ nums);
+        System.out.println("Reversed arr arrayList :"+ arr);
     }
 }
