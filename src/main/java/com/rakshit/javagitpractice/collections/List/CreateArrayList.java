@@ -1,4 +1,4 @@
-package com.rakshit.javagitpractice.collections.ArrayList;
+package com.rakshit.javagitpractice.collections.List;
 import java.util.*;
 public class CreateArrayList {
     public static void main(String [] args){
