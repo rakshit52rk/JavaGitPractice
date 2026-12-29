@@ -5,7 +5,7 @@ public class LargestNumber {
         System.out.println("enter the size of arraylist");
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        ArrayList<Integer>arr = new ArrayList<>();
+        List<Integer>arr = new ArrayList<>();
         System.out.println("Enter the elements of arrayList");
         for (int i=0 ; i<n; i++){
             arr.add(sc.nextInt());
