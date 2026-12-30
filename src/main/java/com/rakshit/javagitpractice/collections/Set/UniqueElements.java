@@ -3,6 +3,9 @@ import java.util.Scanner;
 import java.util.Set;
 import java.util.HashSet;
 public class UniqueElements {
+
+    // It is done using HashSet
+
     public static void main(String [] args){
         Scanner sc = new Scanner (System.in);
         System.out.println("Enter the size of arrayList ");
@@ -21,3 +24,5 @@ public class UniqueElements {
         sc.close();
     }
 }
+// intersection of 2 sets or arrayLists
+//              list1.retainAll(list2);
