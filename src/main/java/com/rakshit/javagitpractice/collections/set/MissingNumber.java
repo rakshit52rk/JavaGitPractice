@@ -1,4 +1,4 @@
-package com.rakshit.javagitpractice.collections.Set;
+package com.rakshit.javagitpractice.collections.set;
 import java.util.Set;
 import java.util.HashSet;
 //     Your class name should follow PascalCase.

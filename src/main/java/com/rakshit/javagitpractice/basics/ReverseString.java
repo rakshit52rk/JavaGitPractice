@@ -1,6 +1,6 @@
 package com.rakshit.javagitpractice.basics;
 import java.util.*;
-public class reverseString {
+public class ReverseString {
     public static void main(String [] args){
     Scanner sc = new Scanner(System.in);
     System.out.println("Enter the valid string");

@@ -1,5 +1,4 @@
-package com.rakshit.javagitpractice.collections.Set;
-import java.util.List;
+package com.rakshit.javagitpractice.collections.set;
 import java.util.Set;
 import java.util.HashSet;
 class  dsf{

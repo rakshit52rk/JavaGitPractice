@@ -1,6 +1,6 @@
 package com.rakshit.javagitpractice.basics;
 import java.util.*;
-public class palindrome {
+public class Palindrome {
     public static void main(String[] args){
         System.out.println("Enter the name to check wheather it is palindrome or not");
         Scanner sc = new Scanner (System.in);

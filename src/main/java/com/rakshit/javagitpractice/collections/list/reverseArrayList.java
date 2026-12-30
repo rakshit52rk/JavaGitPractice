@@ -1,4 +1,4 @@
-package com.rakshit.javagitpractice.collections.List;
+package com.rakshit.javagitpractice.collections.list;
 import java.util.*;
 public class reverseArrayList {
     public static void main(String [] args){
