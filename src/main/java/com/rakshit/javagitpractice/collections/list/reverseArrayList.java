@@ -1,10 +1,12 @@
 package com.rakshit.javagitpractice.collections.list;
-import java.util.*;
+import java.util.ArrayList;
+import java.util.Scanner;
 public class reverseArrayList {
     public static void main(String [] args){
         System.out.println("enter the size of arraylist");
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
+        System.out.println("enter the elements of arraylist");
         ArrayList<Integer>arr = new ArrayList<>(n);
         for(int i = 0 ; i < n ; i++){
             int num = sc.nextInt();
