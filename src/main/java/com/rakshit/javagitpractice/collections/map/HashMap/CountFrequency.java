@@ -30,6 +30,8 @@ public class CountFrequency {
         Count c = new Count();
         Map<Integer,Integer>result = c.count(arr);
         System.out.println(result);
+        HighestFrequency f = new HighestFrequency();
+        f.findHighestFrequency(result);
         sc.close();
     }
 }
